@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./fonts/stylesheet.css">
+    <link rel="stylesheet" href="./libs/swiper/swiper-bundle.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/lenis@1.3.4/dist/lenis.css">
+    <link rel="icon" href="./assets/icons/favicon.png">
+    <title>HOSET</title>
+    <script>
+        document.documentElement.style.setProperty('--fixed-vh', `${window.innerHeight}px`);
+    </script>
+
+   
+</head>
+<body>
+
+
+    <!-- <div id="preloader">
+        <img src="./assets/icons/logo.svg" alt="">
+        <span class="loader"></span>
+    </div>  -->
+
+    <!-- Бургер меню -->
+    <!-- <nav class="menu">
+        <img class="burger-logo" src="./assets/icons/logo.svg" alt="logo">
+        <ul class="burger__list">
+            <div class="burger-first-column">
+                <li class="burger__list-link"><a href="./index.html">Home</a></li>
+                <li class="burger__list-link"><a href="#technology">Our approach</a></li>
+                <li class="burger__list-link"><a href="#offer">What we offer</a></li>
+                <li class="burger__list-link"><a href="#cognitive">AI Technology</a></li>
+                <li class="burger__list-link"><a href="#invest">Investments</a></li>
+            </div>
+        </ul>
+
+        <div class="burger__button"  onclick="showPopup()">
+            <span class="burger__button-text ">Leave a request</span>
+            <div class="burger__button-circle">
+                <img src="./assets/icons/white-arrow-svg.svg" alt="">
+            </div>
+        </div>
+
+        <div class="contacts__wrap">
+            <a class="contacts__block" href="https://t.me/">
+                <div class="contacts__block-icon"><img src="./assets/icons/tel-contacts.svg" alt="tel"></div>
+            </a>
+            <a class="contacts__block" href="https://wa.me/">
+                <div class="contacts__block-icon"><img src="./assets/icons/wa-contacts.svg" alt="wa"></div>
+            </a>            
+            <a class="contacts__block contacts__block-popup" href="tel:">
+                <div class="contacts__block-icon"><img src="./assets/icons/mail.svg" alt="inst"></div>
+            </a>            
+            <a class="contacts__block" href="mailto:">
+                <div class="contacts__block-icon"><img src="./assets/icons/inst.svg" alt="mail"></div>
+            </a>
+            
+                
+        </div>
+    </nav>
+    
+    <div class="close-btn">
+        <span class="close-line"></span>
+        <span class="close-line"></span>
+    </div> -->
+
+    <header class="header">
+        <img src="./assets/icons/logo.svg" alt="" class="logo">
+        <ul class="nav-menu">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="#technology">About us</a></li>
+            <li><a href="#offer">Services</a></li>
+            <li><a href="#cognitive">Free estimate</a></li>
+            <li><a href="#invest">Our Projects</a></li>
+            <li><a href="#invest">Contact</a></li>
+            <li><a href="#invest">Blog</a></li>
+            <li><a href="#invest">Service</a></li>
+            <li><a href="#invest">Areas</a></li>
+        </ul>
+        <a href="#technology" class="header-button-catalog">Catalog</a>
+        <!-- <div class="header-button-contact" onclick="showPopup()">Contact us <img src="./assets/icons/white-arrow-svg.svg" alt=""></div> -->
+        <div class="burger-menu mobile">
+            <div class="burger-btn">
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+                <span class="burger-line"></span>
+            </div>           
+        </div>
+    </header>
+
+    <main>
+
+        <div class="container-mobile">
+            <div class="header-inner">
+                <div class="head-back-wrap">
+                    <!-- <video src="./assets/head-video.mp4" class="header-back" muted autoplay loop playsinline preload="auto"></video> -->
+                </div>                
+                
+                <div class="header__content">
+                    <!-- <div class="header__content-back"></div> -->
+                    <h1 class="header__head">INNOVATIVE STEEL-LIGHT-CONCRETE SYSTEM FOR MODERN CONSTRUCTION</h1>
+                    <div class="header__buttons-block">
+
+                        <div class="header__button header__button-estimate" onclick="showPopup()">
+                            <span class="header__button-text">Get free Estimate</span>
+                            <img src="./assets/icons/white-arrow-svg.svg" alt="" class="header__button-arrow">
+                        </div>
+
+                        <a href="#products" class="header__button header__button-services">
+                            <span class="header__button-text">Our services</span>
+                            <img src="./assets/icons/white-arrow-svg.svg" alt="" class="header__button-arrow">
+                        </a>
+                    </div>                    
+                </div>
+                
+                
+            </div>
+        </div>
+
+
+        <div class="container-max">
+            <div class="about-inner">
+                <div class="about__image-wrap">
+                    <img class="about__image-logo" src="./assets/icons/logo.svg" alt="">
+                    <img class="about__image-item" src="./assets/about.webp" alt="">
+                </div>
+
+                <div class="about__content">
+                    <h2 class="about__content-header">WHAT IS <span class="about__content-header-text"> STEEL-LIGHT-CONCRETE SYSTEM</span></h2>
+                    <p class="about__content-text">Steel-Light-Concrete is a modern construction technology that combines a strong galvanized steel frame with lightweight foam concrete, creating warm, durable, and energy-efficient buildings. The steel frame provides exceptional load-bearing capacity and long-term stability, while the monolithic foam concrete core delivers excellent thermal and acoustic insulation.</p>
+                    <div class="header__button header__button-estimate" onclick="showPopup()">
+                        <span class="header__button-text">Get free Estimate</span>
+                        <img src="./assets/icons/white-arrow-svg.svg" alt="" class="header__button-arrow">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- <div class="container">
+            <div class="included-inner">
+                <div class="included__head">
+                    <h2 class="included__head-header">
+                        <pre>WHAT INCLUDED
+.         IN TLC-SYSTEM</pre>
+                    </h2>
+
+                    <div class="included__head-content">
+                        <p class="included__head-content-text">– is an innovative construction technology that combines durable steel structures with lightweight foam concrete casting.</p>
+                        <img src="./assets/icons/logo.svg" alt="" class="logo-header">
+                    </div>
+
+                </div>
+                
+            </div>
+        </div> -->
+
+        <div class="container">
+            <div class="showreel-inner">
+
+                <div class="swiper fade-in" id="showreel-slider"> 
+
+                    <div class="showreel__head">
+                        <h2 class="showreel__head-header">SHOWREEL</h2>
+                        
+                        <div class="slider-buttons showreel-slider-buttons fade-in">
+                            <div class="button-slider-prev showreel-button-prev">
+                                <div class="button-slider-arrow"><img src="./assets/icons/white-arrow-svg.svg" alt=""></div>
+                                <p>Prev.</p>
+                            </div>
+                            <div class="button-slider-next showreel-button-next">
+                                <p>Next</p>
+                                <div class="button-slider-arrow"><img src="./assets/icons/white-arrow-svg.svg" alt=""></div>
+                            </div>
+                        </div>   
+
+                    </div>
+
+
+                    <div class="swiper-wrapper showreel__swiper-wrapper">                         
+                            
+                        <div class="swiper-slide showreel__swiper-slide">
+                            <img src="./assets/slider1.webp" alt="">
+                        </div>
+
+                        <div class="swiper-slide showreel__swiper-slide">
+                            <img src="./assets/slider2.webp" alt="">
+                        </div>
+
+                        <div class="swiper-slide showreel__swiper-slide">
+                            <img src="./assets/slider3.webp" alt="">
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        
+        <div class="container-max">
+            <div class="advantages-inner">
+                <div class="advantages__head">
+                    <h2 class="advantages__head-header">CAPABILITIES AND ADVANTAGES</h2>
+                    <img src="./assets/icons/logo.svg" alt="" class="logo-header">
+                </div>
+
+                <div class="advantages__content">
+
+                    <div class="advantages__content-item">
+                        <p class="advantages-name">SPEED</p>
+                        <p class="advantages-text">Factory-produced components and on-site assembly cut construction time by 30–50 percent. Industrial design and prefabrication ensure faster completion with consistent quality.</p>
+                        <p class="advantages-number">/01</p>
+                    </div>
+
+                    <div class="advantages__content-item">
+                        <p class="advantages-name">FLEXIBILITY / ADAPTABILITY</p>
+                        <p class="advantages-text">The system can be customized for diverse climates, from cold northern regions to hot, humid zones. Off-site manufacturing allows delivery and installation even in hard-to-reach areas.</p>
+                        <p class="advantages-number">/02</p>
+                    </div>
+
+                    <div class="advantages__content-item">
+                        <p class="advantages-name">STRENGTH</p>
+                        <p class="advantages-text">A galvanized steel frame provides exceptional load-bearing capacity and earthquake resistance. The zinc-magnesium coating protects against corrosion for decades of durability.</p>
+                        <p class="advantages-number">/03</p>
+                    </div>
+
+                    <div class="advantages__content-item">
+                        <p class="advantages-name">MODULARITY</p>
+                        <p class="advantages-text">Standardized modules and ready-made components allow easy scaling and quick design adjustments. Projects can grow or change without disrupting schedules or budgets.</p>
+                        <p class="advantages-number">/04</p>
+                    </div>
+
+                    <div class="advantages__content-item">
+                        <p class="advantages-name">PRECISION</p>
+                        <p class="advantages-text">Comprehensive factory planning integrates architectural and engineering elements into a single system. This minimizes on-site errors and ensures exact fits at every construction stage.</p>
+                        <p class="advantages-number">/05</p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        
+        
+        
+
+    </main>
+
+    <footer>
+        <div class="container" id="footer">
+            <div class="footer-inner">
+                <div class="footer__first-row fade-in">
+
+                    <div class="footer__block">
+                        <p class="footer__header">Cryptopowered by</p>
+                        <img src="./assets/icons/logo.svg" class="footer__logo" alt="">
+                    </div>
+
+                    <div class="footer__block">
+                        <p class="footer__header">Contact Us</p>
+                        <div class="footer__block-links" onclick="showPopup()">
+                            <p class="footer-link" >Leave a request</p>
+                        </div>
+                    </div>
+
+                    <div class="footer__block">
+                        <p class="footer__header">About us</p>
+                        <div class="footer__block-links">
+                            <a class="footer-link" href="#technology">Our approach</a>
+                            <a class="footer-link" href="#offer">What we offer</a>
+                            <a class="footer-link" href="#cognitive">AI Technology</a>
+                            <a class="footer-link" href="#invest">Investments</a>
+                        </div>
+                    </div>
+
+                    <div class="footer__block">
+                        <p class="footer__header">Follow us</p>
+                        <div class="footer__block-icons">
+                            <a class="footer-icon" href="https://t.me/"><img src="./assets/icons/tel-contacts.svg" alt=""></a>
+                            <a class="footer-icon" href="https://wa.me/"><img src="./assets/icons/wa-contacts.svg" alt=""></a>
+                            <a class="footer-icon" href="tel:"><img src="./assets/icons/x.svg" alt=""></a>
+                            <a class="footer-icon" href="mailto:"><img src="./assets/icons/in.svg" alt=""></a>
+                        </div>
+                        <div class="footer__block-copy mobile">
+                            <p class="footer__header">Cryptopowered by</p>
+                            <p class="footer__copy-logo">3PX LLC</p>                        
+                        </div>
+                    </div>
+                    
+                    
+                </div>
+    
+                <div class="footer__second-row fade-in">
+                    <div class="footer__adress">
+                        <p class="footer__adress-name">3PX LLC</p>
+                        <p class="footer__adress-text">Office 2022, floor 2 Dubai Supreme court Complex, Umm Hurair 2, Dubai, UAE</p>
+                    </div>
+                    
+                    <div class="footer-pay">
+                        <a href="https://fernandes-media.com/"><img src="./assets/icons/logo-fm.svg" alt="" class="footer-pay-item"></a>
+                    </div>
+
+                    <div class="footer__policy">
+                        <a href="" class="footer__privacy-text">Privacy</a>
+                        <a href="" class="footer__privacy-text">Policy</a>
+                        <a href="" class="footer__privacy-text">Terms & Conditions</a>
+                    </div>
+
+                </div>
+                
+    
+            </div>
+        </div>
+    </footer>
+
+    <!-- <div id="popup-overlay">
+        <div id="popup">
+            <div class="popup-wrap">
+                <div class="popoup__close" onclick="closePopup()"></div>
+                <div class="popup__head">
+                    <h2 class="popup__head-header">Leave<span class="br-mobile"></span> a request</h2>
+                    <p class="popup__head-text">Leave your phone number and we will contact you as soon as possible.</p>
+                </div>
+                
+                <form class="contacts__form" action="" method="get" enctype="multipart/form-data">
+                    <div class="label-wrap label-wrap-popup">
+
+                            <label class="form-name fade-in">
+                                <input class="contacts-form-input" type="text" name="name" placeholder="Your name">
+                            </label>      
+
+                            <label class="form-email fade-in">
+                                <input class="contacts-form-input" type="number" name="number" placeholder="Your phone number">
+                            </label> 
+
+                            <div class="burger__button burger__button-popup">
+                                <span class="burger__button-text">Leave a request</span>
+                                <div class="burger__button-circle">
+                                    <img src="./assets/icons/white-arrow-svg.svg" alt="">
+                                </div>
+                            </div> 
+                          
+                    </div>                      
+                </form>
+
+                <div class="contacts__wrap contacts__wrap-popup">
+                    <a class="contacts__block" href="mailto:">
+                        <div class="contacts__block-icon"><img src="./assets/icons/mail.svg" alt="mail"></div>
+                    </a>
+                    <a class="contacts__block" href="https://t.me/">
+                        <div class="contacts__block-icon"><img src="./assets/icons/tel-contacts.svg" alt="tel"></div>
+                    </a>
+                    <a class="contacts__block" href="https://wa.me/">
+                        <div class="contacts__block-icon"><img src="./assets/icons/wa-contacts.svg" alt="wa"></div>
+                    </a>            
+                    <a class="contacts__block contacts__block-popup" href="tel:">
+                        <div class="contacts__block-icon"><img src="./assets/icons/inst.svg" alt="inst"></div>
+                    </a>            
+                    
+                    
+                        
+                </div>
+
+            
+            </div>
+        </div>
+    </div> -->
+
+
+<script src="./libs/swiper/swiper-bundle.min.js" defer></script> 
+<script src="https://unpkg.com/lenis@1.3.4/dist/lenis.min.js" defer></script>
+<script src="./libs/gsap/gsap.min.js" defer></script> 
+<script src="./libs/gsap/ScrollTrigger.min.js" defer></script>
+<script src="./script.js" defer></script>
+
+</body>
+</html>
